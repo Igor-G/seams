@@ -1,0 +1,13 @@
+{
+  "name": "seams",
+  "owner": {
+    "name": "Igor-G"
+  },
+  "plugins": [
+    {
+      "name": "seams",
+      "source": "./",
+      "description": "Build, review, audit and document third-party integrations with the Seams rules."
+    }
+  ]
+}

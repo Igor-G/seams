@@ -1,0 +1,13 @@
+{
+  "name": "seams",
+  "version": "0.1.0",
+  "description": "Guardrails for third-party integrations: a manifesto, checklist, templates and a skill that helps coding agents build, review, audit and document integrations that don't tear at the seams.",
+  "author": {
+    "name": "Igor-G",
+    "url": "https://github.com/Igor-G"
+  },
+  "homepage": "https://github.com/Igor-G/seams",
+  "repository": "https://github.com/Igor-G/seams",
+  "license": "MIT",
+  "keywords": ["integrations", "webhooks", "api", "reliability", "security", "runbook", "skills"]
+}
